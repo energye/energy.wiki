@@ -1,0 +1,1 @@
+The latest version of Energy 2.0 has been released
